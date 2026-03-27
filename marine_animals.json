@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Cá Heo Bốt",
+    "type": "Động vật có vú",
+    "description": "Cá heo bốt (Bottlenose Dolphin) là loài sinh vật biển cực kỳ thông minh, thân thiện và nổi tiếng với khả năng giao tiếp phức tạp.",
+    "img_src": "https://images.unsplash.com/photo-1607153333880-911b33a01784"
+  },
+  {
+    "name": "Rùa Xanh",
+    "type": "Bò sát",
+    "description": "Rùa xanh là một trong những loài rùa biển lớn nhất thế giới, chúng thường di cư hàng ngàn km giữa bãi đẻ trứng và bãi kiếm ăn.",
+    "img_src": "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f"
+  },
+  {
+    "name": "Cá Mập Trắng Lớn",
+    "type": "Cá sụn",
+    "description": "Là loài cá ăn thịt lớn nhất đại dương, cá mập trắng sở hữu khứu giác nhạy bén và tốc độ săn mồi đáng kinh ngạc.",
+    "img_src": "https://images.unsplash.com/photo-1560275619-4662e36fa65c"
+  },
+  {
+    "name": "Sứa Mặt Trăng",
+    "type": "Động vật thân mềm",
+    "description": "Sứa mặt trăng có thân hình trong suốt, thường trôi dạt theo các dòng hải lưu. Chúng mang vẻ đẹp huyền ảo dưới đáy biển.",
+    "img_src": "https://images.unsplash.com/photo-1551606552-b13c19bbf045"
+  }
+]
